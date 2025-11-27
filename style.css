@@ -1,0 +1,41 @@
+.build{
+    /* border: 1px solid; */
+    height: 200vh;
+    position: relative;
+    /* align-content: center; */
+}
+.bac{
+    /* border: 1px solid red; */
+    width: 70%;
+    height: 130vh;
+    position: absolute;
+    left: 230px;
+    top: 250px;
+    background: rgb(252, 197, 153);
+}
+.boxs{
+    /* border: 1px solid blue; */
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 30px;
+    position: absolute;
+    /* left: 150px; */
+    justify-content: center;
+    top: 160px;
+}
+.box{
+    /* border: 1px solid green; */
+    width : 25%;
+    height: 400px;
+}
+.box img{
+    width: 100%;
+    height: 100%;
+}
+.build button{
+    border-radius: 50px;
+    position: absolute;
+    bottom: -20px;
+    left: 700px;
+    padding: 10px;
+}
